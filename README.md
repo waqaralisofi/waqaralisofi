@@ -1,4 +1,4 @@
-<img width="1024" height="1024" alt="facebook-face-profile-waqar" src="https://github.com/user-attachments/assets/75080379-46b9-470c-b47b-6adcc6c5e26f" />
+<img width="2500" height="625" alt="Waqar Ali — Network & Security Engineer, Dammam" src="https://github.com/user-attachments/assets/e041356c-ddc3-4181-b3a1-e5c7ae722baa" />
 
 # Waqar Ali — Network & Security Engineer
 Dammam, Saudi Arabia · Smart Level ICT
@@ -9,4 +9,5 @@ Pakistani network and security engineer and content creator based in Dammam, Sau
 Ruijie/Reyee · MikroTik · FortiGate · VLANs · SD-WAN · ACLs · Firewalls · Captive portal · Guest Wi-Fi isolation · Yeastar/Grandstream VoIP · Dahua/Hikvision CCTV
 ## Daily network tips
 LinkedIn https://www.linkedin.com/in/waqaralisofi | YouTube https://www.youtube.com/@WaqarAliSofi | X/Threads @waqaralisofi | TikTok @waqaralisofi1
+GitLab https://gitlab.com/waqaralisofi | Kaggle https://www.kaggle.com/waqaralisofi | All links https://linktr.ee/waqaralisofi
 Contact: waqaralisofi@gmail.com
